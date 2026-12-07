@@ -1,4 +1,4 @@
-# # 1.
+ # # 1.
 # a=100 #global variable
 # def num():
 #     a=10 #local variable created
