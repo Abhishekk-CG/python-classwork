@@ -6,6 +6,32 @@
 # print(person)
 # print(person["course"][1]["marks"])
 
-# 2.
-person={1:"Hello",True:"Hey",False:"hi",0:"there","Greetings":"Morning!"}
-print(person)
+# # 2.
+# person={1:"Hello",True:"Hey",False:"hi",0:"there","Greetings":"Morning!"}
+# print(person)
+
+# # 3.
+# student={"virat":18,"thala":7,"rohit":32}
+# print(student["virat"])
+# print(student.get("Virat","not Available"))
+
+# # 4.
+# print(student.pop("bretlee","Foreigners are not allowed"))
+
+
+# 5.
+dict={}
+i=0
+while i!=9:
+    a=input("Enter the name of the fruit: ")
+    if a in dict:
+        dict[a]+=1
+    else:
+        dict[a]=0
+    print("""
+If you want to stop Click 9
+If you want to continue Click Any digit
+""")
+    i=int(input("Enter your choice: "))
+
+print(dict)
