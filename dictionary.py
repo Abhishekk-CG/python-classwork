@@ -19,19 +19,19 @@
 # print(student.pop("bretlee","Foreigners are not allowed"))
 
 
-# 5.
-dict={}
-i=0
-while i!=9:
-    a=input("Enter the name of the fruit: ")
-    if a in dict:
-        dict[a]+=1
-    else:
-        dict[a]=0
-    print("""
-If you want to stop Click 9
-If you want to continue Click Any digit
-""")
-    i=int(input("Enter your choice: "))
+# # 5.
+# dict={}
+# i=0
+# while i!=9:
+#     a=input("Enter the name of the fruit: ")
+#     if a in dict:
+#         dict[a]+=1
+#     else:
+#         dict[a]=0
+#     print("""
+# If you want to stop Click 9
+# If you want to continue Click Any digit
+# """)
+#     i=int(input("Enter your choice: "))
 
-print(dict)
+# print(dict)
