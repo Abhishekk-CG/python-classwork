@@ -35,3 +35,50 @@
 #     i=int(input("Enter your choice: "))
 
 # print(dict)
+
+# # 6.
+# str="BatmanSuperman"
+# dict={}
+# for char in str:
+#     if char in dict:
+#         dict[char]+=1
+#     else:
+#         dict[char]=1
+# print(dict)
+
+# # 7.
+# dict={}
+# value=65
+# count=1
+# while value<=90:
+#     dict[chr(value)]=count
+#     value+=1
+#     count+=1
+# print(dict)
+
+# 8.
+str1="listten"
+str2="sillent"
+
+if len(str1)!=len(str2):
+    print("The strings are not an anagram")
+
+dict1={}
+dict2={}
+
+for char in str1:
+    if char in dict1:
+        dict1[char]+=1
+    else:
+        dict1[char]=1
+
+for char in str2:
+    if char in dict2:
+        dict2[char]+=1
+    else:
+        dict2[char]=1
+
+if dict1!=dict2:
+    print("The strings are not an anagram")
+else:
+    print("String1 and string2 are anagram")
