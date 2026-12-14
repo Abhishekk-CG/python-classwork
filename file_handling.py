@@ -84,9 +84,59 @@
 #             count+=1
 # print(count)
 
-# 9.
-nums = [4,1,2,1,2]
-for i in range(len(nums)):
-    count=nums.count(nums[i])
-    if count==1:
-        print(nums[i])
+# # 9.
+# nums = [4,1,2,1,2]
+# for i in range(len(nums)):
+#     count=nums.count(nums[i])
+#     if count==1:
+#         print(nums[i])
+
+# # 10.
+# with open("index.txt","r",encoding="utf-8") as file:
+#     print(file.closed)
+# print(file.closed)
+
+# # 11.
+# list=[]
+# total=0
+# for i in range(6):
+#     marks=int(input("Enter the marks of subject: "))
+#     list.append(marks)
+#     list=sorted(list,reverse=True)
+#     file=open("index.txt","a",encoding="UTF-8")
+#     file.write(f"subject{i+1}: {str(marks)}\n")
+# for j in range(5):
+#     total+=list[j]
+# file.write(f"Your percentage for best of 5 subjects are {total/5}%")
+# file.close()
+
+# # 12.
+# n=int(input("Enter the total number of subjects that you have: "))
+# list=[]
+# for i in range(n):
+#     marks=int(input("Enter the marks of subject: "))
+#     file=open("index.txt","w",encoding="UTF-8")
+#     file.write(f"subject{i+1}: {str(marks)} \n")
+#     file.close()
+#     file=open("index.txt","r",encoding="UTF-8")
+#     lines=file.readline()
+#     lines=lines.split(" ")
+
+# 13.
+# nums=[9,6,4,2,3,5,7,0,1]
+# nums=sorted(nums)
+# for num in nums:
+#     if (num+1) not in nums:
+#         print(num+1)
+
+# # 14.
+# nums=[0,1,0,3,12]
+# nums.sort()
+# print(nums)
+# for num in nums:
+#     if num==0:
+#         nums.remove(0)
+#         nums.append(0)
+# print(nums)
+
+# 15.
