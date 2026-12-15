@@ -139,4 +139,36 @@
 #         nums.append(0)
 # print(nums)
 
-# 15.
+# # 15.
+# nums = [2,14,18,22,22]
+# for num in nums:
+#     if nums.count(num)>=2:
+#         print(True)
+    
+# # 16.
+# n=15
+# list=[]
+# for i in range(1,n+1):
+    
+#     if i<=n:
+#         if i%3==0:
+#             list.append("FIZZ")
+#         elif i%5==0:
+#             list.append("BUZZ")
+#         elif i%15==0:
+#             list.append("FIZZBUZZ")
+#         else:
+#             list.append(i)
+    
+# print(list)
+
+
+# 17.
+nums = [1,1,1,1,1]
+list=[]
+for i in range(len(nums)):
+    if i==0:
+        list.append(nums[i])
+    else:
+        list.append(nums[i-1]+nums[i])
+print(list)
