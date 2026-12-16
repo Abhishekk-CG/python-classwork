@@ -163,12 +163,42 @@
 # print(list)
 
 
-# 17.
-nums = [1,1,1,1,1]
-list=[]
-for i in range(len(nums)):
-    if i==0:
-        list.append(nums[i])
-    else:
-        list.append(nums[i-1]+nums[i])
-print(list)
+# # 17.
+# nums = [1,1,1,1,1]
+# list=[]
+# for i in range(len(nums)):
+#     if i==0:
+#         list.append(nums[i])
+#     else:
+#         list.append(nums[i-1]+nums[i])
+# print(list)
+
+# # 18.
+# import json
+# with open("student.json","r",encoding="utf-8") as file:
+#     data=json.load(file)
+#     print(data[0]["name"])
+
+# # 19.
+# accounts = [[1,2,3],[3,2,1]]
+# highest=0
+# for list in accounts:
+#     count=0
+#     for nums in list:
+#         count+=nums
+#     if count>highest:
+#         highest=count
+# print(highest)
+
+# num=13
+# binary=""
+# if num==0:
+#     binary="0"
+
+# 21.
+nums = [12,345,2,6,7896]
+count=0
+for num in nums:
+    if len(str(num)) % 2 == 0:
+        count+=1
+print(count)
