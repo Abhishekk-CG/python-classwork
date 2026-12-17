@@ -195,10 +195,12 @@
 # if num==0:
 #     binary="0"
 
-# 21.
-nums = [12,345,2,6,7896]
-count=0
-for num in nums:
-    if len(str(num)) % 2 == 0:
-        count+=1
-print(count)
+# # 21.
+# nums = [12,345,2,6,7896]
+# count=0
+# for num in nums:
+#     if len(str(num)) % 2 == 0:
+#         count+=1
+# print(count)
+
+# 22.
