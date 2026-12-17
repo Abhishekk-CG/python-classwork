@@ -40,7 +40,14 @@
 # nums.extend(nums)
 # print(nums)
 
-numbers = [30, 10, 20, 10]
-new=numbers.copy()
-new[0]=50
-print(numbers)
+# numbers = [30, 10, 20, 10]
+# new=numbers.copy()
+# new[0]=50
+# print(numbers)
+
+# # 1920
+# nums = [0,2,1,5,3,4]
+# result=[]
+# for num in nums:
+#     result.append(nums[num])
+# print(result)
