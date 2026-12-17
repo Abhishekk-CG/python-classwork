@@ -51,3 +51,28 @@
 # for num in nums:
 #     result.append(nums[num])
 # print(result)
+
+# # 1662
+# word1 = ["ab", "c"]
+# word2 = ["a", "bc"]
+# first=""
+# second=""
+# for word in word1:
+#     first+=word
+# for text2 in word2:
+#     second+=text2
+# if first==second:
+#     print(True)
+# else:
+#     print(False)
+
+# 1512.
+nums = [8,1,2,2,3]
+result=[]
+for num in nums:
+    count=0
+    for numb in nums:
+        if num > numb:
+            count += 1
+    result.append(count)
+print(result)
