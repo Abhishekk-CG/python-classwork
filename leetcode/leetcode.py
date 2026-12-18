@@ -66,13 +66,69 @@
 # else:
 #     print(False)
 
-# 1512.
-nums = [8,1,2,2,3]
-result=[]
-for num in nums:
-    count=0
-    for numb in nums:
-        if num > numb:
-            count += 1
-    result.append(count)
-print(result)
+# # 1512.
+# nums = [8,1,2,2,3]
+# result=[]
+# for num in nums:
+#     count=0
+#     for numb in nums:
+#         if num > numb:
+#             count += 1
+#     result.append(count)
+# print(result)
+
+# # 1470
+# nums = [2,5,1,3,4,7]
+# n=3
+# i=0
+# result=[]
+# while i!=n:
+#     result.append(nums[i])
+#     result.append(nums[i+n])
+#     i+=1
+# print(result)
+
+# # 1773.
+# items = [
+#     ["phone","blue","pixel"],
+#     ["computer","silver","lenovo"],
+#     ["phone","silver","iphone"]
+#     ]
+# ruleKey = "color" 
+# ruleValue = "silver"
+
+# keys=["type","color","name"]
+# count=0
+# results=[]
+
+# for item in items:
+#     obj=dict(zip(keys,item))
+#     results.append(obj)
+
+# for result in results:
+#     for key,value in result.items():
+#         if key==ruleKey and value==ruleValue:
+#             count+=1
+# print(count)
+
+# # Another solution:-
+# index={"type":0,"color":1,"name":2}[ruleKey]
+# count=0
+# for item in items:
+#     if item[index]==ruleValue:
+#         count+=1
+# print(count)
+
+# 383.
+ransomNote = "aa"
+magazine = "ab"
+
+result=""
+output=""
+for text in ransomNote:
+    result+=text
+    if result in magazine:
+        output=True
+    else:
+        output=False
+print(output)
