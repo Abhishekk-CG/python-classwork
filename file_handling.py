@@ -203,4 +203,38 @@
 #         count+=1
 # print(count)
 
-# 22.
+# # 22.
+# # uses of seek:- it simply brings the pointer to the starrting of the file.
+# file=open("greet.txt","r",encoding="utf-8")
+# print(file.read())
+# print(file.read() == "")
+# file.seek(0)
+# print(file.read())
+
+# # 23.
+# import json
+# with open("student.json","r",encoding="utf-8") as file:
+#     student=json.load(file)
+#     print(student[0]["name"])
+
+# 24.
+import json
+with open("students.json","r",encoding="utf-8") as file:
+    students=json.load(file)
+students.append({'name': 'Priya', 'marks': 85})
+with open("students.json","w",encoding="utf-8") as file:
+    json.dump(students,file,indent=4,ensure_ascii=False)
+
+
+# 25.
+import json
+with open("students.json","r",encoding="utf-8") as file:
+    students=json.load(file)
+    for student in students:
+        if student["marks"] >= 80:
+            student["status"]="Pass"
+        else:
+            student["status"]="Fail"
+
+with open("students.json","w",encoding="utf-8") as file:
+    json.dump(students,file,indent=4,ensure_ascii=False)

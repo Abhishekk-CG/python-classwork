@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Ravi",
+        "marks": 80,
+        "status": "Pass"
+    },
+    {
+        "name": "Neha",
+        "marks": 90,
+        "status": "Pass"
+    },
+    {
+        "name": "Amit",
+        "marks": 70,
+        "status": "Fail"
+    },
+    {
+        "name": "Priya",
+        "marks": 85,
+        "status": "Pass"
+    }
+]
