@@ -172,6 +172,33 @@
 #     i+=1 
 # print(max(result))
 
-# 1413
-nums = [-3,2,-3,4,2]
-    
+# # 1413
+# nums = [-3,2,-3,4,2]
+# list=[0]
+# i=0
+# for num in nums:
+#     list.append(list[i]+num)
+#     i+=1
+# lowest=min(list)
+# if lowest<0:
+#     print((-1*lowest)+1)
+# else:
+#     print(lowest+1)
+
+# # 1389.
+# nums = [0,1,2,3,4]
+# index= [0,1,2,2,1]
+# target=[]
+# for i in range(len(index)):
+#     target.insert(index[i],nums[i])
+# print(target)
+
+# # 1299.
+# arr=[17,18,5,4,6,1]
+# result=[]
+# n=len(arr)
+# for i in range(n-1):
+#     arr=arr[1:]
+#     result.insert(i,max(arr))
+# result.append(-1)
+# print(result)
