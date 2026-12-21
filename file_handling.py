@@ -238,3 +238,9 @@ with open("students.json","r",encoding="utf-8") as file:
 
 with open("students.json","w",encoding="utf-8") as file:
     json.dump(students,file,indent=4,ensure_ascii=False)
+
+# 26.
+with open("greet.txt","r",encoding="utf-8") as file:
+    lines=file.readlines()
+    print(lines)
+    print(len(lines))

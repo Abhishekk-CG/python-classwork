@@ -119,16 +119,59 @@
 #         count+=1
 # print(count)
 
-# 383.
-ransomNote = "aa"
-magazine = "ab"
+# # 383.
+# ransomNote = "aa"
+# magazine = "ab"
 
-result=""
-output=""
-for text in ransomNote:
-    result+=text
-    if result in magazine:
-        output=True
-    else:
-        output=False
-print(output)
+# result=""
+# output=""
+# for text in ransomNote:
+#     result+=text
+#     if result in magazine:
+#         output=True
+#     else:
+#         output=False
+# print(output)
+
+# # 387.
+# s = "leetcode"
+# list=[]
+# index={}
+# for text in s:
+#     if text not in index:
+#         index[text]=1
+#     else:
+#         index[text]+=1
+# for ch, count in index.items():
+#     if count==1:
+#         print(s.index(ch))
+# else:
+#     print(-1)
+
+# # 389.
+# s = "abcd" 
+# t = "abcde"
+# result=""
+# dict={}
+
+# for char in t:
+#     if char not in s:
+#         dict[char]=1
+#     else:
+#         dict[char]+=1
+
+# for char
+
+# # 1732.
+# gain = [-5,1,5,0,-7]
+# result=[0]
+# i=0
+# for step in gain:
+#     value=step+result[i]
+#     result.append(value)
+#     i+=1 
+# print(max(result))
+
+# 1413
+nums = [-3,2,-3,4,2]
+    
