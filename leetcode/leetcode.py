@@ -202,3 +202,23 @@
 #     result.insert(i,max(arr))
 # result.append(-1)
 # print(result)
+
+# # 66.
+# digits = [1,2,3]
+# result=0
+# for digit in digits:
+#     result*=10
+#     result+=digit
+# result+=1
+# output=[]
+# for text in str(result):
+#     output.append(text)
+# print(output)
+
+# # 14.
+# strs = ["flower","flow","flight"]
+# result=strs[0]
+# for i in range(1,len(strs)):
+#     while not strs[i].startswith(result):
+#         result=result[:-1]
+# print(result)
