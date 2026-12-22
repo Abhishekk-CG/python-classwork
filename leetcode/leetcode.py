@@ -222,3 +222,73 @@
 #     while not strs[i].startswith(result):
 #         result=result[:-1]
 # print(result)
+
+# 13.
+# roman = {'I': 1,'V': 5,'X': 10,'L': 50,'C': 100,'D': 500,'M': 1000}
+# total=0
+# s="III"
+# for i in range(len(s)):
+#     curr=roman[s[i]]
+#     if i<len(s)-1:
+#         naxt=roman[s[i+1]]
+#         if curr<naxt:
+#             total-=curr
+#         else:
+#             total+=curr
+#     else:
+#         total+=curr
+# print(total)
+
+# # 28.
+# haystack = "sadbutsad"
+# needle = "sad"
+
+# if needle in haystack:
+#     print(haystack.find(needle))
+
+# # 27.
+# nums = [3,2,2,3] 
+# val = 3
+# count=len(nums)
+# for i in range(len(nums)):
+#     if val==nums[i]:
+#         count-=1
+#         nums[i]="_"
+# print(nums)
+# print(count)
+
+# # 28.
+# nums1 = [4,9,5]
+# nums2 = [9,4,9,8,4]
+# result=[]
+# for num in nums1:
+#     if num in nums2:
+#         if num not in result:
+#             result.append(num)
+# print(result)
+
+# 392.
+s = "abd"
+t = "ahbgdccc"
+dict1={}
+dict2={}
+
+for text in s:
+    if text not in dict1:
+        dict1[text]=1
+    else:
+        dict1[text]+=1
+
+for text in t:
+    if text not in dict2:
+        dict2[text]=1
+    else:
+        dict2[text]+=1
+
+for key,value in dict1.items():
+    if key in dict2.keys():
+        if dict1[key] <= dict2[key]:
+            result=True
+    else:
+        result=False
+print(result)
