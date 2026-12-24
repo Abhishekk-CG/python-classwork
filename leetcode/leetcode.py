@@ -267,28 +267,39 @@
 #             result.append(num)
 # print(result)
 
-# 392.
-s = "abd"
-t = "ahbgdccc"
-dict1={}
-dict2={}
+# # 392.
+# s = "abd"
+# t = "ahbgdccc"
+# dict1={}
+# dict2={}
 
-for text in s:
-    if text not in dict1:
-        dict1[text]=1
-    else:
-        dict1[text]+=1
+# for text in s:
+#     if text not in dict1:
+#         dict1[text]=1
+#     else:
+#         dict1[text]+=1
 
-for text in t:
-    if text not in dict2:
-        dict2[text]=1
-    else:
-        dict2[text]+=1
+# for text in t:
+#     if text not in dict2:
+#         dict2[text]=1
+#     else:
+#         dict2[text]+=1
 
-for key,value in dict1.items():
-    if key in dict2.keys():
-        if dict1[key] <= dict2[key]:
-            result=True
-    else:
-        result=False
-print(result)
+# for key,value in dict1.items():
+#     if key in dict2.keys():
+#         if dict1[key] <= dict2[key]:
+#             result=True
+#     else:
+#         result=False
+# print(result)
+
+# # 258.
+# num=119
+# output=0
+# while num!=0:
+#     output+=num%10
+#     num=num//10
+#     if num==0 and output>9:
+#         num=output
+#         output=0
+# print(output)
